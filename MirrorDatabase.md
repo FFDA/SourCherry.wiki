@@ -12,7 +12,7 @@ Changes (based on the last modified date) will be tracked **after** user sets `M
 
 ### Exporting Database on Close
 
-There is an option to enable automatic exporting of the database when the user leaves the `MainView` - the view where the database content is displayed. In other words, the database export will be triggered when the user navigates back to the database selection activity or opens the preferences.
+There is an option to enable automatic exporting of the database when the user leaves the `MainView` - the view where the database content is displayed. In other words, the database export will be triggered when the user leaves the app, navigates back to the database selection activity or opens the preferences.
 
 For this feature to work, *notification permission is required*. The app should request this permission if it doesn't already have it when the user enables the feature.
 
