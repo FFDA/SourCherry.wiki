@@ -14,7 +14,7 @@ Changes (based on the last modified date) will be tracked **after** user sets `M
 
 There is an option to enable automatic exporting of the database when the user leaves the `MainView` - the view where the database content is displayed. In other words, the database export will be triggered when the user leaves the app, navigates back to the database selection activity or opens the preferences.
 
-For this feature to work, *notification permission is required*. The app should request this permission if it doesn't already have it when the user enables the feature.
+For this feature to work, *notification permission is required*. The app should request this permission if it doesn't already have it when the user enables the feature. While it does not seem to be necessary, it's advisable, to turn off battery optimization for the app.
 
 Since Android aggressively manages power usage, it may terminate the app and its process at any time. To ensure data integrity, multiple checks are performed during the export process to prevent database corruption.
 
